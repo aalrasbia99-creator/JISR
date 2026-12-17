@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">JISR bridge mark</title>
+  <desc id="desc">A geometric bridge arch framing a stylized letter J, with a copper point above and sage supports.</desc>
+  <circle cx="100" cy="24" r="10" fill="#A65335"/>
+  <path d="M22 158 V143 C22 96.9 56.9 60 100 60 C143.1 60 178 96.9 178 143 V158"
+        fill="none" stroke="#183B36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 145 V158 M169 145 V158" fill="none" stroke="#A9C9B8" stroke-width="11" stroke-linecap="round"/>
+  <path d="M79 80 H119 V128 C119 149 105 164 83 164 C64 164 51 153 47 136"
+        fill="none" stroke="#183B36" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47 136 H62" fill="none" stroke="#183B36" stroke-width="13" stroke-linecap="round"/>
+</svg>

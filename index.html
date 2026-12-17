@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F4EFE5" />
+  <link rel="icon" type="image/svg+xml" href="assets/jisr-mark-dark.svg?v=1" />
+  <meta name="description" content="JISR — تجربة رقمية أكثر سهولة وشمولاً للجميع." />
+  <title>JISR | جِسر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">تجاوز إلى المحتوى</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="JISR home">
+        <img class="brand-symbol" src="assets/jisr-mark.svg?v=2" alt="" aria-hidden="true" />
+        <span class="brand-name">JISR<span>جِسر</span></span>
+      </a>
+      <div class="workspace-label" data-i18n="workspace">مساحة العمل</div>
+      <nav class="main-nav" aria-label="Main menu">
+        <a class="nav-link active" href="#overview" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span><span class="nav-label" data-i18n="overview">نظرة عامة</span></a>
+        <a class="nav-link" href="#tools"><span class="nav-icon" aria-hidden="true">◈</span><span class="nav-label" data-i18n="tools">أدوات الوصول</span></a>
+        <a class="nav-link" href="#profiles"><span class="nav-icon" aria-hidden="true">◎</span><span class="nav-label" data-i18n="profiles">ملفات الوصول</span></a>
+        <a class="nav-link" href="#guide"><span class="nav-icon" aria-hidden="true">ⓘ</span><span class="nav-label" data-i18n="guide">دليل الاستخدام</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="extension-card">
+          <div class="extension-icon" aria-hidden="true">↗</div>
+          <div><strong data-i18n="extensionTitle">جِسر معك أينما ذهبت</strong><p data-i18n="extensionDesc">إضافة المتصفح متاحة للتجربة.</p>
+          <span class="status-dot" aria-hidden="true"></span>
+        </div>
+        <div class="user-mini">
+          <div class="avatar" aria-hidden="true">J</div>
+          <div><strong data-i18n="guest">ضيف جِسر</strong><small data-i18n="localSettings">إعدادات محفوظة محلياً</small></div>
+          <span class="more" aria-hidden="true">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main id="main" class="main-content">
+      <header class="topbar" id="top">
+        <div class="crumb"><span data-i18n="breadcrumb">مساحة العمل</span><span class="crumb-slash">/</span><strong data-i18n="overview">نظرة عامة</strong></div>
+        <div class="top-actions">
+          <span class="saved-status" id="savedStatus" role="status" aria-live="polite"><span class="saved-dot" aria-hidden="true"></span><span class="saved-label" data-i18n="saved">تُحفظ التغييرات على هذا الجهاز</span></span>
+          <div class="language-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn active" data-lang="ar" aria-pressed="true">عربي</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button class="icon-button help-button" id="helpButton" type="button" aria-label="Help" title="Help">?</button>
+        </div>
+      </header>
+
+      <section class="welcome-section" id="overview" aria-labelledby="welcomeTitle">
+        <div class="welcome-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="eyebrow">مساحة رقمية تناسب الجميع</span></div>
+          <h1 id="welcomeTitle"><span data-i18n="welcomeLine1">تصفّح بطريقتك،</span><br /><em data-i18n="welcomeLine2">ووصل بلا حواجز.</em></h1>
+          <p data-i18n="welcomeDesc">خصّص تجربتك الرقمية بخطوات بسيطة. اختر ما يناسبك، وشاهد التغيير مباشرة في المعاينة.</p>
+          <a class="text-link" href="#tools"><span data-i18n="exploreTools">اكتشف أدوات الوصول</span><span aria-hidden="true">←</span></a>
+        </div>
+        <div class="welcome-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-core"><span class="core-ring"></span><span class="core-symbol">ج</span></div>
+          <span class="art-chip chip-one">Aa</span><span class="art-chip chip-two">◖)))</span><span class="art-chip chip-three">◐</span>
+          <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+        </div>
+      </section>
+
+      <section class="section-heading" id="tools">
+        <div><div class="section-kicker" data-i18n="personalize">تحكّم بتجربتك</div><h2 data-i18n="toolsTitle">أدوات الوصول</h2></div>
+        <span class="section-note" data-i18n="toolsNote">كل تغيير يظهر في المعاينة مباشرة</span>
+      </section>
+
+      <div class="workspace-grid">
+        <section class="controls-column" aria-label="Accessibility controls">
+          <article class="tool-card voice-card">
+            <div class="tool-card-head"><div class="tool-symbol voice-symbol" aria-hidden="true">♫</div><span class="tool-label" data-i18n="recommended">مقترح لك</span></div>
+            <h3 data-i18n="voiceTitle">القراءة الصوتية</h3>
+            <p data-i18n="voiceDesc">استمع إلى نص المعاينة بصوت واضح.</p>
+            <div class="voice-controls">
+              <button class="primary-button" id="readButton" type="button"><span aria-hidden="true">▶</span><span data-i18n="read">استمع الآن</span></button>
+              <button class="round-button" id="stopButton" type="button" aria-label="Stop reading" title="Stop reading" disabled>■</button>
+              <label class="speed-select"><span class="visually-hidden" data-i18n="readingSpeed">سرعة القراءة</span><select id="speechRate" aria-label="Reading speed"><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select></label>
+            </div>
+            <div class="voice-feedback" id="voiceFeedback" role="status" aria-live="polite" data-i18n="voiceReady">جاهز للقراءة</div>
+          </article>
+
+          <article class="tool-card text-card">
+            <div class="tool-card-head"><div class="tool-symbol text-symbol" aria-hidden="true">Aa</div><span class="tool-label" data-i18n="textControl">وضوح النص</span></div>
+            <h3 data-i18n="textTitle">حجم النص</h3>
+            <p data-i18n="textDesc">اضبط حجم النص بما يريح عينيك.</p>
+            <div class="text-size-row">
+              <button id="decreaseText" class="size-button" type="button" aria-label="Decrease text size">A−</button>
+              <div class="size-meter"><div class="meter-track"><span id="sizeFill"></span></div><strong id="sizeValue" aria-live="polite">100%</strong></div>
+              <button id="increaseText" class="size-button" type="button" aria-label="Increase text size">A+</button>
+            </div>
+            <button id="resetText" class="subtle-link" type="button" data-i18n="reset">إعادة الضبط</button>
+          </article>
+
+          <article class="tool-card palette-card">
+            <div class="tool-card-head"><div class="tool-symbol palette-symbol" aria-hidden="true">◒</div><span class="tool-label" data-i18n="visualAccess">إمكانية الرؤية</span></div>
+            <h3 data-i18n="paletteTitle">ألوان مريحة وواضحة</h3>
+            <p data-i18n="paletteDesc">اختر لوحة ألوان بتباين أوضح.</p>
+            <div class="palette-options" role="group" aria-label="Color palette">
+              <button class="palette-option selected" type="button" data-palette="default" aria-pressed="true"><span class="palette-dots default-dots"><i></i><i></i><i></i></span><span data-i18n="standard">قياسي</span></button>
+              <button class="palette-option" type="button" data-palette="colorSafe" aria-pressed="false"><span class="palette-dots safe-dots"><i></i><i></i><i></i></span><span data-i18n="colorSafe">مناسب لعمى الألوان</span></button>
+            </div>
+            <div class="cvd-preview-control">
+              <label for="cvdMode" data-i18n="cvdLabel">عاين أنواعاً مختلفة من قصور رؤية الألوان</label>
+              <select id="cvdMode" aria-describedby="cvdNote">
+                <option value="none" data-i18n="cvdNone">رؤية طبيعية</option>
+                <option value="protanopia" data-i18n="cvdProtanopia">Protanopia — محاكاة ضعف الأحمر</option>
+                <option value="deuteranopia" data-i18n="cvdDeuteranopia">Deuteranopia — محاكاة ضعف الأخضر</option>
+                <option value="tritanopia" data-i18n="cvdTritanopia">Tritanopia — محاكاة ضعف الأزرق والأصفر</option>
+              </select>
+              <small id="cvdNote" data-i18n="cvdNote">هذه محاكاة توضيحية للمراجعة فقط؛ لا تشخّص الحالة ولا تصحّح الرؤية.</small>
+            </div>
+          </article>
+
+          <article class="tool-card display-card">
+            <div class="tool-card-head"><div class="tool-symbol display-symbol" aria-hidden="true">◐</div><span class="tool-label" data-i18n="display">العرض</span></div>
+            <h3 data-i18n="displayTitle">وضع العرض</h3>
+            <p data-i18n="displayDesc">غيّر طريقة عرض المحتوى.</p>
+            <div class="mode-options" role="group" aria-label="Display mode">
+              <button class="mode-option selected" type="button" data-mode="standard" aria-pressed="true"><span aria-hidden="true">☼</span><span data-i18n="normalMode">عادي</span></button>
+              <button class="mode-option" type="button" data-mode="contrast" aria-pressed="false"><span aria-hidden="true">◑</span><span data-i18n="contrastMode">تباين عالٍ</span></button>
+              <button class="mode-option" type="button" data-mode="reading" aria-pressed="false"><span aria-hidden="true">▤</span><span data-i18n="readingMode">قراءة</span></button>
+            </div>
+          </article>
+        </section>
+
+        <section class="preview-column" aria-labelledby="previewHeading">
+          <div class="preview-topline"><div><span class="live-dot"></span><span data-i18n="livePreview">معاينة مباشرة</span></div><span class="preview-caption" data-i18n="previewCaption">جرّب الأدوات وشاهد النتيجة</span></div>
+          <div class="preview-frame" id="previewFrame">
+            <div class="preview-browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><div class="browser-address"><span aria-hidden="true">⌑</span> example.com/accessibility</div><span class="preview-menu" aria-hidden="true">•••</span></div>
+            <div class="sample-site" id="sampleSite">
+              <div class="sample-nav"><span class="sample-brand"><b class="sample-brand-mark">N</b><span data-i18n="sampleBrand">مساحة إلهام</span></span><div class="sample-nav-links"><span data-i18n="sampleDiscover">اكتشف</span><span data-i18n="sampleStories">قصص</span><span data-i18n="sampleAbout">من نحن</span></div><button type="button" class="sample-nav-button" data-i18n="sampleJoin">انضم إلينا</button></div>
+              <div class="sample-content">
+                <span class="sample-category" data-i18n="sampleCategory">مساحة للجميع</span>
+                <h2 data-i18n="sampleHeadline">كل فكرة تستحق<br />أن تُرى وتُسمع.</h2>
+                <p data-i18n="sampleParagraph">التجربة الرقمية الأفضل هي التي تفتح أبوابها للجميع. نصمّم ونبتكر لنمنح كل شخص فرصة الوصول والمشاركة بطريقته الخاصة.</p>
+                <div class="sample-actions"><button class="sample-cta" type="button" data-i18n="sampleExplore">استكشف المزيد <span aria-hidden="true">←</span></button><span class="sample-read-time" data-i18n="sampleReadTime">٣ دقائق قراءة</span></div>
+                <div class="sample-status-legend" aria-label="Status examples">
+                  <span class="sample-status success"><b aria-hidden="true">✓</b><span data-i18n="sampleStatusGood">مكتمل</span></span>
+                  <span class="sample-status review"><b aria-hidden="true">!</b><span data-i18n="sampleStatusReview">قيد المراجعة</span></span>
+                  <span class="sample-status alert"><b aria-hidden="true">×</b><span data-i18n="sampleStatusAlert">يحتاج انتباه</span></span>
+                </div>
+              </div>
+              <div class="sample-visual" aria-hidden="true"><div class="sample-circle circle-back"></div><div class="sample-circle circle-mid"></div><div class="sample-circle circle-front"><span>∞</span></div><span class="sample-star star-a">✳</span><span class="sample-star star-b">✦</span></div>
+              <div class="sample-footer"><span data-i18n="sampleFooter">التصميم الشامل يبدأ بالاهتمام بالتفاصيل.</span><span>01 / 03</span></div>
+            </div>
+          </div>
+          <div class="preview-foot"><span class="preview-foot-icon" aria-hidden="true">ⓘ</span><span data-i18n="previewDisclaimer">هذه معاينة توضيحية؛ التغييرات هنا لا تؤثر في المواقع الأخرى بعد.</span></div>
+
+          <article class="shortcuts-card" id="guide">
+            <div class="shortcuts-heading"><div><div class="section-kicker" data-i18n="quickAccess">وصول سريع</div><h3 data-i18n="shortcutsTitle">اختصارات لوحة المفاتيح</h3></div><span class="keyboard-icon" aria-hidden="true">⌨</span></div>
+            <div class="shortcut-list">
+              <div><span data-i18n="shortcutRead">تشغيل / إيقاف القراءة</span><kbd>Ctrl</kbd><b>+</b><kbd>Alt</kbd><b>+</b><kbd>Shift</kbd><b>+</b><kbd>M</kbd></div>
+              <div><span data-i18n="shortcutContrast">تفعيل التباين العالي</span><kbd>Ctrl</kbd><b>+</b><kbd>Alt</kbd><b>+</b><kbd>Shift</kbd><b>+</b><kbd>H</kbd></div>
+              <div><span data-i18n="shortcutReset">إعادة ضبط العرض</span><kbd>Ctrl</kbd><b>+</b><kbd>Alt</kbd><b>+</b><kbd>Shift</kbd><b>+</b><kbd>O</kbd>></div>
+            </div>
+          </article>
+        </section>
+      </div>
+
+      <section class="profiles-section" id="profiles" aria-labelledby="profilesTitle">
+        <div class="profiles-heading">
+          <div>
+            <div class="section-kicker" data-i18n="profilesEyebrow">إعدادات جاهزة</div>
+            <h2 id="profilesTitle" data-i18n="profilesTitle">اختر تجربة تناسبك</h2>
+            <p data-i18n="profilesDesc">طبّق مجموعة من إعدادات الوصول بضغطة واحدة، ويمكنك تعديلها في أي وقت.</p>
+          </div>
+          <span class="profile-count" aria-hidden="true">4</span>
+        </div>
+        <div class="profile-status" id="profileStatus" role="status" aria-live="polite">الملف النشط: إعداد مخصص</div>
+        <div class="profiles-grid">
+          <article class="profile-card" data-profile-card="visual">
+            <div class="profile-card-top"><span class="profile-icon visual-profile-icon" aria-hidden="true">◉</span><span class="profile-chip" data-i18n="profileVisualChip">وضوح الرؤية</span></div>
+            <h3 data-i18n="profileVisualTitle">الرؤية الواضحة</h3>
+            <p data-i18n="profileVisualDesc">نص أكبر، تباين أقوى، وألوان أكثر تمييزاً.</p>
+            <div class="profile-tags"><span data-i18n="tagLargeText">نص أكبر</span><span data-i18n="tagContrast">تباين عالٍ</span><span data-i18n="tagClearColors">ألوان واضحة</span></div>
+            <button class="profile-apply" type="button" data-apply-profile="visual" aria-pressed="false"><span class="profile-button-label" data-i18n="applyProfile">تطبيق الملف</span><span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="profile-card" data-profile-card="reading">
+            <div class="profile-card-top"><span class="profile-icon reading-profile-icon" aria-hidden="true">▤</span><span class="profile-chip" data-i18n="profileReadingChip">قراءة مريحة</span></div>
+            <h3 data-i18n="profileReadingTitle">القراءة المريحة</h3>
+            <p data-i18n="profileReadingDesc">خط أكبر ومساحة قراءة هادئة تركز على المحتوى.</p>
+            <div class="profile-tags"><span data-i18n="tagLargeText">نص أكبر</span><span data-i18n="tagReadingView">وضع القراءة</span></div>
+            <button class="profile-apply" type="button" data-apply-profile="reading" aria-pressed="false"><span class="profile-button-label" data-i18n="applyProfile">تطبيق الملف</span><span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="profile-card" data-profile-card="focus">
+            <div class="profile-card-top"><span class="profile-icon focus-profile-icon" aria-hidden="true">◎</span><span class="profile-chip" data-i18n="profileFocusChip">تركيز</span></div>
+            <h3 data-i18n="profileFocusTitle">التركيز الهادئ</h3>
+            <p data-i18n="profileFocusDesc">قلّل المشتتات واجعل النص والمحتوى في المقدمة.</p>
+            <div class="profile-tags"><span data-i18n="tagReadingView">وضع القراءة</span><span data-i18n="tagClearColors">ألوان واضحة</span></div>
+            <button class="profile-apply" type="button" data-apply-profile="focus" aria-pressed="false"><span class="profile-button-label" data-i18n="applyProfile">تطبيق الملف</span><span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="profile-card" data-profile-card="keyboard">
+            <div class="profile-card-top"><span class="profile-icon keyboard-profile-icon" aria-hidden="true">⌨</span><span class="profile-chip" data-i18n="profileKeyboardChip">تنقل أسهل</span></div>
+            <h3 data-i18n="profileKeyboardTitle">التنقل بلوحة المفاتيح</h3>
+            <p data-i18n="profileKeyboardDesc">إبراز أوضح لموضع التركيز أثناء التنقل دون ماوس.</p>
+            <div class="profile-tags"><span data-i18n="tagKeyboard">لوحة المفاتيح</span><span data-i18n="tagFocusRing">مؤشر تركيز واضح</span></div>
+            <button class="profile-apply" type="button" data-apply-profile="keyboard" aria-pressed="false"><span class="profile-button-label" data-i18n="applyProfile">تطبيق الملف</span><span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+        <p class="profiles-note"><span aria-hidden="true">ⓘ</span><span data-i18n="profilesNote">هذه ملفات بداية قابلة للتخصيص؛ عدّل أي إعداد من أدوات الوصول أعلاه في أي وقت.</span></p>
+      </section>
+
+      <footer class="page-footer"><span>© 2026 JISR</span><span data-i18n="footerTagline">تقنية أقرب للجميع، وتجربة بلا حواجز.</span><a href="README.md" data-i18n="projectGuide">دليل المشروع</a></footer>
+    </main>
+  </div>
+  <svg class="jisr-filter-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <filter id="jisr-cvd-protanopia" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.152286 1.052583 -0.204868 0 0 0.114503 0.786281 0.099216 0 0 -0.003882 -0.048116 1.051998 0 0 0 0 0 1 0"/></filter>
+      <filter id="jisr-cvd-deuteranopia" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.367322 0.860646 -0.227968 0 0 0.280085 0.672501 0.047413 0 0 -0.011820 0.042940 0.968881 0 0 0 0 0 1 0"/></filter>
+      <filter id="jisr-cvd-tritanopia" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="1.255528 -0.076749 -0.178779 0 0 -0.078411 0.930809 0.147602 0 0 0.004733 0.691367 0.303900 0 0 0 0 0 1 0"/></filter>
+    </defs>
+  </svg>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/profiles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
